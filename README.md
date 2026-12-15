@@ -19,4 +19,4 @@ Originally built in **Java 21 + Swing** as my college final project, then ported
 
 ### 💬 Languages
 
-Russian · Hebrew
+Russian · Hebrew · English
